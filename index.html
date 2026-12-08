@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="NeuralCarving generates controllable normal textures for 3D assets, adding fine surface detail while preserving geometry. Explore interactive results and comparisons." name="description"/>
+  <link href="data:," rel="icon"/>
+  <title>
+   NeuralCarving: Controllable Normal Texture Generation for 3D Assets
+  </title>
+  <link as="font" crossorigin="" href="fonts/newsreader.woff2" rel="preload" type="font/woff2"/>
+  <link as="font" crossorigin="" href="fonts/study-sans.woff2" rel="preload" type="font/woff2"/>
+  <link href="style.css?v=7b2edb44d931" rel="stylesheet"/>
+  <script type="importmap">
+   {"imports":{"three":"./vendor/three/build/three.module.js","three/examples/":"./vendor/three/examples/"}}
+  </script>
+  <link href="https://ruihangao.github.io/NeuralCarving/" rel="canonical"/>
+  <meta content="website" property="og:type"/>
+  <meta content="NeuralCarving: Controllable Normal Texture Generation for 3D Assets" property="og:title"/>
+  <meta content="Controllable surface detail for 3D assets. Text and normal-patch guidance, part-level editing, and interactive comparisons." property="og:description"/>
+  <meta content="https://ruihangao.github.io/NeuralCarving/" property="og:url"/>
+  <meta content="https://ruihangao.github.io/NeuralCarving/assets/fish-poster.png" property="og:image"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+ </head>
+ <body>
+  <nav aria-label="Sections">
+   <a class="brand" href="#">
+    NeuralCarving
+   </a>
+   <div>
+    <a href="#generation">
+     Generation
+    </a>
+    <a href="#diverse-geometry">
+     More examples
+    </a>
+    <a href="#editing">
+     Part editing
+    </a>
+    <a href="#patches">
+     Patch control
+    </a>
+    <a href="#baselines">
+     Comparisons
+    </a>
+    <a href="#conditioning">
+     Conditioning
+    </a>
+    <a href="#resources">
+     Resources
+    </a>
+   </div>
+  </nav>
+  <header class="hero">
+   <div class="hero-inner">
+    <div class="hero-copy">
+     <p class="eyebrow">
+      Carnegie Mellon University · Roblox
+     </p>
+     <h1>
+      <span class="title-name">
+       NeuralCarving
+      </span>
+      <span class="title-subtitle">
+       Controllable Normal Texture Generation
+       <br/>
+       for 3D Assets
+      </span>
+     </h1>
+     <div aria-label="Authors" class="project-authors">
+      <span>
+       Ruihan Gao
+       <sup>
+        1
+       </sup>
+      </span>
+      <span>
+       Peiye Zhuang
+       <sup>
+        2
+       </sup>
+      </span>
+      <span>
+       Jun-Yan Zhu
+       <sup>
+        1
+       </sup>
+      </span>
+      <span>
+       Tinghui Zhou
+       <sup>
+        2
+       </sup>
+      </span>
+      <span>
+       Kangle Deng
+       <sup>
+        2
+       </sup>
+      </span>
+     </div>
+     <p class="affiliations">
+      <span>
+       <sup>
+        1
+       </sup>
+       Carnegie Mellon University
+      </span>
+      <span>
+       <sup>
+        2
+       </sup>
+       Roblox
+      </span>
+     </p>
+     <p class="intro">
+      Fine surface detail. The same geometry.
+     </p>
+     <div aria-label="Project resources" class="project-links">
+      <a class="primary" href="#generation">
+       Explore in 3D
+      </a>
+      <span class="release-status">
+       Code
+       <span>
+        coming soon
+       </span>
+      </span>
+      <span class="release-status">
+       Data
+       <span>
+        coming soon
+       </span>
+      </span>
+     </div>
+    </div>
+    <img alt="Generated fish with fine scale detail and orange fins" class="hero-image" fetchpriority="high" src="assets/fish-poster.png"/>
+   </div>
+  </header>
+  <main>
+   <section class="paper-introduction" id="idea">
+    <div class="section-title">
+     <h2>
+      TL;DR
+     </h2>
+     <p>
+      NeuralCarving turns text and/or a normal-patch example into fine surface detail on an existing 3D mesh, from fish scales and fabric weave to engraved patterns. Generated normal textures make these details respond to changing light without changing the geometry. Users can texture an entire object or edit a selected part.
+     </p>
+    </div>
+   </section>
+   <section id="generation">
+    <div class="section-title">
+     <p class="eyebrow">
+      FROM USER INPUT TO A TEXTURED ASSET
+     </p>
+     <h2>
+      End-to-end generation
+     </h2>
+     <p>
+      The fish demonstrates the full pipeline: the mesh fixes its shape, text describes its appearance, and a normal patch provides an example of overlapping scales. An image-generation frontend creates aligned color and normal references, which guide the 3D backend’s texture generation. These reference images are intermediate guides, not renders of the finished asset. Rotate the fish and toggle
+      <strong>
+       Normal texture
+      </strong>
+      in 3D view to see the scales’ shading contribution while geometry, color, and other material channels stay fixed.
+     </p>
+    </div>
+    <div class="demo" data-section="generation">
+     <div class="generation-layout">
+      <aside>
+       <div class="references">
+       </div>
+       <details class="prompt">
+        <summary>
+         Input text prompt
+        </summary>
+        <p>
+        </p>
+       </details>
+      </aside>
+      <div class="viewer-area">
+       <div class="viewers">
+       </div>
+      </div>
+     </div>
+     <div class="toolbar">
+     </div>
+     <p class="hint">
+      Drag to orbit · Scroll or pinch to zoom · Shift-drag to pan
+     </p>
+    </div>
+   </section>
+   <section id="diverse-geometry">
+    <div class="section-title">
+     <p class="eyebrow">
+      MORE TEASER EXAMPLES
+     </p>
+     <h2>
+      Diverse geometry and textures
+     </h2>
+     <p>
+      The cabbage, wishing well, and boot demonstrate the 3D texturing stage across organic and constructed shapes, using the color and normal references shown above each video. Inspect the leaf detail and the well’s and boot’s surface textures as the three videos play together. The first six seconds rotate the objects; the next six move the light with the camera fixed. Changing highlights reveal the normal texture’s contribution to surface relief without altering geometry or silhouettes.
+     </p>
+    </div>
+    <div class="teaser-grid">
+     <article class="teaser-card">
+      <h3>
+       Cabbage
+      </h3>
+      <div class="references compact">
+       <figure>
+        <button aria-label="Expand Cabbage RGB reference" class="teaser-reference" type="button">
+         <img alt="Cabbage RGB reference" loading="lazy" src="assets/teaser-6543-rgb.png"/>
+        </button>
+        <figcaption>
+         RGB reference
+        </figcaption>
+       </figure>
+       <figure>
+        <button aria-label="Expand Cabbage Normal reference" class="teaser-reference" type="button">
+         <img alt="Cabbage Normal reference" loading="lazy" src="assets/teaser-6543-ws_normal.png"/>
+        </button>
+        <figcaption>
+         Normal reference
+        </figcaption>
+       </figure>
+      </div>
+      <video aria-label="Cabbage: rotation and relighting" muted="" playsinline="" poster="videos/teaser-6543.jpg" preload="metadata" src="videos/teaser-6543.mp4?v=seek2">
+      </video>
+      <div class="video-actions">
+       <button class="teaser-fullscreen" type="button">
+        Fullscreen cabbage
+       </button>
+      </div>
+     </article>
+     <article class="teaser-card">
+      <h3>
+       Wishing well
+      </h3>
+      <div class="references compact">
+       <figure>
+        <button aria-label="Expand Wishing well RGB reference" class="teaser-reference" type="button">
+         <img alt="Wishing well RGB reference" loading="lazy" src="assets/teaser-1a76-rgb.png"/>
+        </button>
+        <figcaption>
+         RGB reference
+        </figcaption>
+       </figure>
+       <figure>
+        <button aria-label="Expand Wishing well Normal reference" class="teaser-reference" type="button">
+         <img alt="Wishing well Normal reference" loading="lazy" src="assets/teaser-1a76-ws_normal.png"/>
+        </button>
+        <figcaption>
+         Normal reference
+        </figcaption>
+       </figure>
+      </div>
+      <video aria-label="Wishing well: rotation and relighting" muted="" playsinline="" poster="videos/teaser-1a76.jpg" preload="metadata" src="videos/teaser-1a76.mp4?v=seek2">
+      </video>
+      <div class="video-actions">
+       <button class="teaser-fullscreen" type="button">
+        Fullscreen wishing well
+       </button>
+      </div>
+     </article>
+     <article class="teaser-card">
+      <h3>
+       Boot
+      </h3>
+      <div class="references compact">
+       <figure>
+        <button aria-label="Expand Boot RGB reference" class="teaser-reference" type="button">
+         <img alt="Boot RGB reference" loading="lazy" src="assets/teaser-baee-rgb.png"/>
+        </button>
+        <figcaption>
+         RGB reference
+        </figcaption>
+       </figure>
+       <figure>
+        <button aria-label="Expand Boot Normal reference" class="teaser-reference" type="button">
+         <img alt="Boot Normal reference" loading="lazy" src="assets/teaser-baee-ws_normal.png"/>
+        </button>
+        <figcaption>
+         Normal reference
+        </figcaption>
+       </figure>
+      </div>
+      <video aria-label="Boot: rotation and relighting" muted="" playsinline="" poster="videos/teaser-baee.jpg" preload="metadata" src="videos/teaser-baee.mp4?v=seek2">
+      </video>
+      <div class="video-actions">
+       <button class="teaser-fullscreen" type="button">
+        Fullscreen boot
+       </button>
+      </div>
+     </article>
+    </div>
+    <div class="video-actions teaser-controls">
+     <button class="teaser-toggle" type="button">
+      Play all
+     </button>
+     <button class="teaser-rotation" type="button">
+      Play object rotation
+     </button>
+     <button class="teaser-relighting" type="button">
+      Play moving light
+     </button>
+     <label>
+      Timeline
+      <input aria-label="Shared video timeline" class="teaser-progress" max="11.95" min="0" step=".05" type="range" value="0"/>
+     </label>
+    </div>
+    <p class="teaser-status" role="status">
+     Videos play together when this section is visible.
+    </p>
+    <p class="hint">
+     Synchronized playback · 960 × 960 per video · Fullscreen available for each example
+    </p>
+   </section>
+   <section id="editing">
+    <div class="section-title">
+     <p class="eyebrow">
+      CHANGE A SELECTED PART
+     </p>
+     <h2>
+      Part-level editing
+     </h2>
+     <p>
+      Two independent edits start from the original lamp: woven linen on the shade and a terrazzo prompt for the base. The method edits appearance and normals within a selected region while restoring the source representation outside it during generation. Use the linked views to inspect the edited and surrounding parts;
+      <strong>
+       Neutral material
+      </strong>
+      helps isolate relief.
+     </p>
+    </div>
+    <div class="demo" data-section="editing">
+     <div class="references compact">
+     </div>
+     <div class="viewers">
+     </div>
+     <div class="toolbar">
+     </div>
+     <p class="hint">
+      Drag any view to rotate all three · Each edit starts from the original
+     </p>
+    </div>
+   </section>
+   <section id="patches">
+    <div class="section-title">
+     <p class="eyebrow">
+      ONE GEOMETRY, DIFFERENT SURFACE PATTERNS
+     </p>
+     <h2>
+      Control through normal patches
+     </h2>
+     <p>
+      These three results apply strawberry dimples, dragon scales, and gold filigree to the same car-body region. A normal patch supplies example surface structure, while text guides color and finish. The frontend interprets that structure over the object to create references for 3D texturing, rather than simply pasting the patch onto the mesh.
+     </p>
+    </div>
+    <div class="demo" data-section="patches">
+     <div class="references aligned">
+     </div>
+     <div class="viewers">
+     </div>
+     <div class="toolbar">
+     </div>
+     <details class="prompt">
+      <summary>
+       Input text prompts
+      </summary>
+      <div class="prompts">
+      </div>
+     </details>
+     <p class="hint">
+      Linked cameras and lighting · Switch to neutral material to isolate surface relief
+     </p>
+    </div>
+   </section>
+   <section id="baselines">
+    <div class="section-title">
+     <p class="eyebrow">
+      MATCHED CAMERAS · MATCHED LIGHTING
+     </p>
+     <h2>
+      Baseline comparisons in motion
+     </h2>
+     <p>
+      Ours and seven baselines texture the same three objects, with shared input geometry and GT RGB-reference source. Ours uses a normal reference generated from our 2D frontend; no GT normal is supplied. MaterialAnything starts from the TRELLIS.2 textured mesh; Paint-It uses an RGB-derived caption. Ours generates refined surface detail and consistent color textures. The videos support visual inspection under shared camera and lighting settings.
+     </p>
+    </div>
+    <div class="demo video-demo">
+     <div class="selectors">
+      <label>
+       Example
+       <select aria-label="Baseline video example" id="baseline-example">
+       </select>
+      </label>
+      <span class="video-format">
+       2560 × 1440 · 30 fps · 12 seconds
+      </span>
+     </div>
+     <div class="references compact" id="baseline-references">
+     </div>
+     <video aria-label="Synchronized eight-method baseline comparison" controls="" id="baseline-video" loop="" playsinline="" preload="metadata">
+     </video>
+     <div class="video-actions">
+      <button id="play-rotation" type="button">
+       Play object rotation
+      </button>
+      <button id="play-relighting" type="button">
+       Play moving light
+      </button>
+      <button id="video-fullscreen" type="button">
+       Fullscreen
+      </button>
+      <span id="video-status" role="status">
+      </span>
+     </div>
+     <p class="hint">
+      † No normal-texture output. Every method retains its exported material settings. Fullscreen playback makes fine detail easier to inspect.
+     </p>
+    </div>
+    <div class="section-title subheading">
+     <h3>
+      Inspect the plate in 3D
+     </h3>
+     <p>
+      Ours and TRELLIS.2 share the PBR appearance generation, making this pair useful for inspecting the added normal texture; MaterialAnything provides another method with normal-map output. Toggle
+      <strong>
+       Normal texture
+      </strong>
+      without moving the camera, then vary the light or select
+      <strong>
+       Neutral material
+      </strong>
+      to compare relief. As in the videos, ours uses generated normal guidance.
+     </p>
+    </div>
+    <div class="demo" data-section="baseline_plate">
+     <div class="references compact">
+     </div>
+     <div class="viewers">
+     </div>
+     <div class="toolbar">
+     </div>
+     <p class="hint">
+      Linked cameras and lighting · Normal texture has no effect on TRELLIS.2, which does not output a normal map
+     </p>
+    </div>
+   </section>
+   <section id="conditioning">
+    <div class="section-title">
+     <p class="eyebrow">
+      CONTROLLED NORMAL-CONDITIONING COMPARISON
+     </p>
+     <h2>
+      Generated versus GT normal conditioning
+     </h2>
+     <p>
+      This comparison isolates the normal reference: ground truth (GT), rendered from the original textured asset, versus a reference generated from GT RGB and geometry normals. Both use the same RGB reference, mesh, and fine-tuned normal DiT checkpoint. Select
+      <strong>
+       MatSynth
+      </strong>
+      for the model trained on that material subset or
+      <strong>
+       Combined
+      </strong>
+      to include curated synthetic materials. Inspect changes in local relief from linked viewpoints.
+     </p>
+    </div>
+    <div class="demo" data-section="conditioning">
+     <div class="selectors">
+      <label>
+       Object
+       <select id="object">
+       </select>
+      </label>
+      <label>
+       Training data
+       <select id="training">
+        <option value="combined">
+         Combined
+        </option>
+        <option value="matsynth">
+         MatSynth
+        </option>
+       </select>
+      </label>
+     </div>
+     <div class="references compact">
+     </div>
+     <div class="viewers">
+     </div>
+     <div class="toolbar">
+     </div>
+     <p class="hint">
+      Drag either view to compare from the same camera · Results illustrate local differences, not a uniform advantage for either reference source
+     </p>
+    </div>
+   </section>
+   <section class="reading">
+    <h2>
+     Reading the visualizations
+    </h2>
+    <p>
+     <strong>
+      Normal texture
+     </strong>
+     toggles only the normal-map contribution.
+     <strong>
+      Neutral material
+     </strong>
+     removes color and reflectance variation to expose relief;
+     <strong>
+      World normals (geometry+texture)
+     </strong>
+     shows detailed shading directions, while
+     <strong>
+      Geometry normal
+     </strong>
+     shows mesh-derived normals alone. Both use the paper’s Blender Z-up convention. Results are precomputed, with shared lighting within each comparison.
+    </p>
+   </section>
+   <section class="project-resources" id="resources">
+    <div class="section-title">
+     <h2>
+      Code &amp; data
+     </h2>
+     <p>
+      We are preparing the implementation and dataset for release. This page will be updated with download links and instructions as they become available.
+     </p>
+    </div>
+    <div class="resource-grid">
+     <article>
+      <h3>
+       Implementation
+      </h3>
+      <p class="resource-state">
+       Code coming soon
+      </p>
+      <p>
+       The public release will live in the NeuralCarving repository.
+      </p>
+      <a href="https://github.com/RuihanGao/NeuralCarving">
+       View release repository
+      </a>
+     </article>
+     <article>
+      <h3>
+       Dataset
+      </h3>
+      <p class="resource-state">
+       Data coming soon
+      </p>
+      <p>
+       Dataset access and documentation will be added here with the release.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section id="acknowledgements">
+    <div class="section-title">
+     <h2>
+      Acknowledgements
+     </h2>
+    </div>
+    <div class="acknowledgements-placeholder">
+     <p>
+      Acknowledgements will be added here.
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <p>
+    NeuralCarving · Carnegie Mellon University &amp; Roblox
+   </p>
+   <p class="footer-links">
+    <a href="https://github.com/RuihanGao/NeuralCarving">
+     GitHub
+    </a>
+    <span>
+     Interactive results rendered with
+     <a href="https://threejs.org/">
+      Three.js
+     </a>
+     .
+    </span>
+   </p>
+  </footer>
+  <dialog id="image-dialog">
+   <button aria-label="Close expanded reference">
+    Close
+   </button>
+   <img alt=""/>
+   <p>
+   </p>
+  </dialog>
+  <noscript>
+   <p class="notice">
+    Enable JavaScript to use the interactive 3D viewers.
+   </p>
+  </noscript>
+  <script src="app.js?v=3050904e3700" type="module">
+  </script>
+  <script src="teaser-videos.js?v=d26caf0bda55" type="module">
+  </script>
+ </body>
+</html>

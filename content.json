@@ -1,0 +1,627 @@
+{
+  "generation": {
+    "camera": {
+      "position": [
+        0.012634611,
+        -0.014095652,
+        1.859760067
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov_degrees": 35
+    },
+    "models": [
+      {
+        "label": "Generated PBR + normal texture",
+        "url": "assets/fish.glb",
+        "matrix": [
+          1.0000111922048176,
+          0,
+          0,
+          0,
+          0,
+          1.0000111922048176,
+          0,
+          0,
+          0,
+          0,
+          1.0000111922048176,
+          0,
+          -2.9802322387695312e-08,
+          -2.9802322387695312e-08,
+          2.9802322387695312e-08,
+          1
+        ],
+        "poster": "assets/fish-poster.png"
+      }
+    ],
+    "prompt": "A stylized tropical fish with a golden olive-green body, coral-orange fins, and small overlapping shiny scales. Keep a readable eye and fine fin rays; the scales should follow the body smoothly. Preserve the input mesh silhouette, pose, parts and proportions. Express surface relief through the normal map; add no text, logos or new objects.",
+    "references": [
+      {
+        "label": "Input mesh",
+        "url": "assets/fish_mesh.png"
+      },
+      {
+        "label": "Normal patch",
+        "url": "assets/fish_patch.png"
+      },
+      {
+        "label": "Generated RGB reference",
+        "url": "assets/fish_rgb.png"
+      },
+      {
+        "label": "Generated normal reference",
+        "url": "assets/fish_ws.png"
+      }
+    ]
+  },
+  "editing": {
+    "camera": {
+      "position": [
+        1.869937562,
+        0.888462306,
+        -1.569063919
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov_degrees": 35
+    },
+    "models": [
+      {
+        "label": "Original",
+        "url": "assets/lamp-0.glb",
+        "matrix": [
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "poster": "assets/lamp-0-poster.png"
+      },
+      {
+        "label": "Shade: ivory woven linen",
+        "url": "assets/lamp-1.glb",
+        "matrix": [
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "poster": "assets/lamp-1-poster.png"
+      },
+      {
+        "label": "Base edit: terrazzo prompt",
+        "url": "assets/lamp-2.glb",
+        "matrix": [
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          0.500500494,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "poster": "assets/lamp-2-poster.png"
+      }
+    ],
+    "references": [
+      {
+        "label": "Shade: ivory woven linen \u00b7 normal patch",
+        "url": "assets/lamp-1-patch.png"
+      },
+      {
+        "label": "Base edit: terrazzo prompt \u00b7 normal patch",
+        "url": "assets/lamp-2-patch.png"
+      }
+    ]
+  },
+  "patches": {
+    "camera": {
+      "position": [
+        0.548599483,
+        0.975984737,
+        0.827528284
+      ],
+      "target": [
+        0.023853283,
+        -0.020555919,
+        0.012875082
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov_degrees": 40
+    },
+    "models": [
+      {
+        "label": "Strawberry Racer",
+        "url": "assets/car-A1.glb",
+        "matrix": [
+          0.500432752,
+          -7.4475e-05,
+          0.008234031,
+          0,
+          0,
+          0.500480022,
+          0.004526778,
+          0,
+          -0.008234368,
+          -0.004526166,
+          0.500412284,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "poster": "assets/car-A1-poster.png",
+        "prompt": "A bright red sports car with the surface of a ripe strawberry, tiny golden seeds, shallow seed indentations, and subtle organic skin grain.\nPreserve the red and gold palette; keep seed dimples shallow.\nEdit only the frozen painted-body shell. Preserve glass, wheels, tires, lights, grille/trim, mirrors, separate spoiler/rear insert, geometry and all non-target appearance."
+      },
+      {
+        "label": "Dragon-Scale Supercar",
+        "url": "assets/car-A3.glb",
+        "matrix": [
+          0.500432752,
+          -7.4475e-05,
+          0.008234031,
+          0,
+          0,
+          0.500480022,
+          0.004526778,
+          0,
+          -0.008234368,
+          -0.004526166,
+          0.500412284,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "poster": "assets/car-A3-poster.png",
+        "prompt": "Deep sapphire-blue and emerald-green body covered with closely overlapping fantasy dragon-scale patterns, delicately raised scale edges, and subtle scale grain.\nEmbossed scale impressions only; no actual overlapping plates or protrusions. Keep scale direction consistent between panels.\nEdit only the frozen painted-body shell. Preserve glass, wheels, tires, lights, grille/trim, mirrors, separate spoiler/rear insert, geometry and all non-target appearance."
+      },
+      {
+        "label": "Golden Filigree Racer",
+        "url": "assets/car-A4.glb",
+        "matrix": [
+          0.500432752,
+          -7.4475e-05,
+          0.008234031,
+          0,
+          0,
+          0.500480022,
+          0.004526778,
+          0,
+          -0.008234368,
+          -0.004526166,
+          0.500412284,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "poster": "assets/car-A4-poster.png",
+        "prompt": "Champagne-gold metallic car with flowing Art Nouveau botanical engraving, elegant raised floral lines, and fine ornamental sculpted-metal relief.\nKeep ornament readable and sparse enough to avoid crumpled metal.\nEdit only the frozen painted-body shell. Preserve glass, wheels, tires, lights, grille/trim, mirrors, separate spoiler/rear insert, geometry and all non-target appearance."
+      }
+    ],
+    "references": [
+      {
+        "label": "Strawberry Racer \u00b7 normal patch",
+        "url": "assets/car-A1-patch.png"
+      },
+      {
+        "label": "Dragon-Scale Supercar \u00b7 normal patch",
+        "url": "assets/car-A3-patch.png"
+      },
+      {
+        "label": "Golden Filigree Racer \u00b7 normal patch",
+        "url": "assets/car-A4-patch.png"
+      }
+    ]
+  },
+  "conditioning": {
+    "objects": [
+      {
+        "id": "47b0",
+        "label": "Ornamental shield",
+        "camera": {
+          "position": [
+            0.6,
+            0.25,
+            1.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fov_degrees": 40
+        },
+        "models": [
+          {
+            "label": "Combined \u00b7 generated normal reference",
+            "url": "assets/47b0-D16_MS_C26_GTRGB.glb",
+            "poster": "assets/47b0-D16_MS_C26_GTRGB-poster.png"
+          },
+          {
+            "label": "Combined \u00b7 GT normal reference",
+            "url": "assets/47b0-D16_MS.glb",
+            "poster": "assets/47b0-D16_MS-poster.png"
+          },
+          {
+            "label": "MatSynth \u00b7 generated normal reference",
+            "url": "assets/47b0-D16_M_C26_GTRGB.glb",
+            "poster": "assets/47b0-D16_M_C26_GTRGB-poster.png"
+          },
+          {
+            "label": "MatSynth \u00b7 GT normal reference",
+            "url": "assets/47b0-D16_M.glb",
+            "poster": "assets/47b0-D16_M-poster.png"
+          }
+        ],
+        "references": [
+          {
+            "label": "Shared GT RGB",
+            "url": "assets/47b0-reference_rgb.png"
+          },
+          {
+            "label": "Generated normal reference",
+            "url": "assets/47b0-reference_generated_normal.png"
+          },
+          {
+            "label": "GT normal reference",
+            "url": "assets/47b0-reference_normal.png"
+          }
+        ]
+      },
+      {
+        "id": "5e89",
+        "label": "Decorative plate",
+        "camera": {
+          "position": [
+            0.8,
+            1.5,
+            1.3
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fov_degrees": 40
+        },
+        "models": [
+          {
+            "label": "Combined \u00b7 generated normal reference",
+            "url": "assets/5e89-D16_MS_C26_GTRGB.glb",
+            "poster": "assets/5e89-D16_MS_C26_GTRGB-poster.png"
+          },
+          {
+            "label": "Combined \u00b7 GT normal reference",
+            "url": "assets/5e89-D16_MS.glb",
+            "poster": "assets/5e89-D16_MS-poster.png"
+          },
+          {
+            "label": "MatSynth \u00b7 generated normal reference",
+            "url": "assets/5e89-D16_M_C26_GTRGB.glb",
+            "poster": "assets/5e89-D16_M_C26_GTRGB-poster.png"
+          },
+          {
+            "label": "MatSynth \u00b7 GT normal reference",
+            "url": "assets/5e89-D16_M.glb",
+            "poster": "assets/5e89-D16_M-poster.png"
+          }
+        ],
+        "references": [
+          {
+            "label": "Shared GT RGB",
+            "url": "assets/5e89-reference_rgb.png"
+          },
+          {
+            "label": "Generated normal reference",
+            "url": "assets/5e89-reference_generated_normal.png"
+          },
+          {
+            "label": "GT normal reference",
+            "url": "assets/5e89-reference_normal.png"
+          }
+        ]
+      },
+      {
+        "id": "a739",
+        "label": "Helmet",
+        "camera": {
+          "position": [
+            0.7,
+            0.35,
+            1.8
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "fov_degrees": 40
+        },
+        "models": [
+          {
+            "label": "Combined \u00b7 generated normal reference",
+            "url": "assets/a739-D16_MS_C26_GTRGB.glb",
+            "poster": "assets/a739-D16_MS_C26_GTRGB-poster.png"
+          },
+          {
+            "label": "Combined \u00b7 GT normal reference",
+            "url": "assets/a739-D16_MS.glb",
+            "poster": "assets/a739-D16_MS-poster.png"
+          },
+          {
+            "label": "MatSynth \u00b7 generated normal reference",
+            "url": "assets/a739-D16_M_C26_GTRGB.glb",
+            "poster": "assets/a739-D16_M_C26_GTRGB-poster.png"
+          },
+          {
+            "label": "MatSynth \u00b7 GT normal reference",
+            "url": "assets/a739-D16_M.glb",
+            "poster": "assets/a739-D16_M-poster.png"
+          }
+        ],
+        "references": [
+          {
+            "label": "Shared GT RGB",
+            "url": "assets/a739-reference_rgb.png"
+          },
+          {
+            "label": "Generated normal reference",
+            "url": "assets/a739-reference_generated_normal.png"
+          },
+          {
+            "label": "GT normal reference",
+            "url": "assets/a739-reference_normal.png"
+          }
+        ]
+      }
+    ]
+  },
+  "baseline_plate": {
+    "camera": {
+      "position": [
+        -0.3,
+        1.0,
+        -1.55
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov_degrees": 35
+    },
+    "models": [
+      {
+        "label": "Ours (generated R\u2099)",
+        "url": "assets/5e89-D16_MS_C26_GTRGB.glb",
+        "poster": "assets/plate-light-default-0.jpg",
+        "matrix": [
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "url": "assets/plate-baseline-A.glb",
+        "poster": "assets/plate-light-default-1.jpg",
+        "label": "TRELLIS.2 \u00b7 no normal texture",
+        "matrix": [
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "url": "assets/plate-baseline-MA.glb",
+        "poster": "assets/plate-light-default-2.jpg",
+        "label": "MaterialAnything",
+        "matrix": [
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1.000010000100001,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "Shared GT RGB",
+        "url": "assets/5e89-reference_rgb.png"
+      },
+      {
+        "label": "Generated R\u2099 \u00b7 ours",
+        "url": "assets/5e89-reference_generated_normal.png"
+      }
+    ],
+    "lighting": {
+      "ambient": 0.7,
+      "fixed": [
+        {
+          "intensity": 1.2,
+          "position": [
+            -3,
+            2,
+            4
+          ]
+        }
+      ],
+      "moving": [
+        {
+          "intensity": 5,
+          "position": [
+            3,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "baseline_videos": [
+    {
+      "id": "5e89",
+      "label": "Decorative plate",
+      "url": "videos/baseline-5e89.mp4",
+      "poster": "videos/baseline-5e89.jpg",
+      "references": [
+        {
+          "label": "Shared GT RGB",
+          "url": "assets/5e89-reference_rgb.png"
+        },
+        {
+          "label": "Generated R\u2099 \u00b7 ours",
+          "url": "assets/5e89-reference_generated_normal.png"
+        }
+      ]
+    },
+    {
+      "id": "47b0",
+      "label": "Ornamental shield",
+      "url": "videos/baseline-47b0.mp4",
+      "poster": "videos/baseline-47b0.jpg",
+      "references": [
+        {
+          "label": "Shared GT RGB",
+          "url": "assets/47b0-reference_rgb.png"
+        },
+        {
+          "label": "Generated R\u2099 \u00b7 ours",
+          "url": "assets/47b0-reference_generated_normal.png"
+        }
+      ]
+    },
+    {
+      "id": "a739",
+      "label": "Helmet",
+      "url": "videos/baseline-a739.mp4",
+      "poster": "videos/baseline-a739.jpg",
+      "references": [
+        {
+          "label": "Shared GT RGB",
+          "url": "assets/a739-reference_rgb.png"
+        },
+        {
+          "label": "Generated R\u2099 \u00b7 ours",
+          "url": "assets/a739-reference_generated_normal.png"
+        }
+      ]
+    }
+  ]
+}
