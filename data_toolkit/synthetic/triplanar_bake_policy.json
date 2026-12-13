@@ -1,0 +1,89 @@
+{
+  "version": "original-surface-triplanar-xatlas-v2",
+  "uv_policy": "xatlas_triplanar_baked",
+  "xatlas_version": "0.0.11",
+  "chart_options": {
+    "fix_winding": true,
+    "use_input_mesh_uvs": false,
+    "max_boundary_length": 0.0,
+    "max_chart_area": 0.0,
+    "max_cost": 2.0,
+    "max_iterations": 2,
+    "normal_deviation_weight": 2.0,
+    "normal_seam_weight": 4.0,
+    "roundness_weight": 0.009999999776482582,
+    "straightness_weight": 6.0,
+    "texture_seam_weight": 0.5
+  },
+  "pack_options": {
+    "bilinear": true,
+    "blockAlign": true,
+    "bruteForce": false,
+    "create_image": false,
+    "max_chart_size": 0,
+    "padding": 8,
+    "resolution": 2048,
+    "rotate_charts": true,
+    "rotate_charts_to_axis": true,
+    "texels_per_unit": 0.0
+  },
+  "geometry": {
+    "area_min": 0,
+    "area_rule": "float32 normalized area > 0; retain positive faces with conditioned chart units",
+    "chart_conditioning": "power-of-two-area-margin-v1",
+    "missing_normals": "area-weighted per primitive source vertex",
+    "max_removed_area_ratio": 0.0001
+  },
+  "material": {
+    "frame": "normalized whole-asset glTF Y-up",
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": 2.0,
+    "phase": [
+      0.5,
+      0.5
+    ],
+    "blend_exponent": 4,
+    "normal_blend": "signed-plane-shortest-arc-v1",
+    "sampling": "bilinear-repeat-linear-color-raw-data"
+  },
+  "bake": {
+    "samples": [
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.75,
+        0.25
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.75,
+        0.75
+      ]
+    ],
+    "dilation": "nearest-surface-voronoi-chart-owner",
+    "sampler": "repeat-linear-mipmap-linear",
+    "tangent": "gltf-w(1-v)-v1"
+  },
+  "validation": {
+    "roundtrip_atol": 2e-06,
+    "uv_area_min": 1e-15,
+    "max_faces": 2000000,
+    "max_atlas_side": 8192,
+    "tangent_atol": 0.002
+  },
+  "atlas_storage": {
+    "canvas": "next-square-power-of-two",
+    "placement": "top-left; preserve xatlas pixel coordinates",
+    "overlap_repair": "split conflicting charts into source-triangle AddMesh groups; at most 3 attempts",
+    "max_attempts": 3
+  }
+}

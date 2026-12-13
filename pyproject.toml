@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools==83.0.0", "wheel==0.47.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuralcarving"
+version = "0.2.0.dev0"
+description = "Supplied-reference PBR and residual normal generation"
+requires-python = ">=3.10,<3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = [
+  "torch==2.6.0", "torchvision==0.21.0", "numpy==2.2.6",
+  "scipy==1.15.3", "pandas==2.3.3", "Pillow==9.5.0.post2",
+  "easydict==1.13", "einops==0.8.2", "tqdm==4.67.1",
+  "trimesh==4.12.2", "transformers==5.13.0", "safetensors==0.8.0",
+  "huggingface-hub==1.25.1", "opencv-python-headless==5.0.0.93",
+  "timm==1.0.28", "kornia==0.8.2", "matplotlib==3.10.8", "xatlas==0.0.11", "plyfile==1.1.4", "pygltflib==1.16.5",
+]
+
+[project.optional-dependencies]
+validation = ["pytest==7.4.4"]
+training = ["tensorboard==2.21.0", "lpips==0.1.4"]
+evaluation = ["lpips==0.1.4", "open_clip_torch==3.3.0"]
+data = ["OpenEXR==3.3.3"]
+
+
+[project.scripts]
+neuralcarving = "neuralcarving.cli:main"
+neuralcarving-regression = "neuralcarving.regression.runner:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["neuralcarving*", "trellis2*", "data_toolkit*", "eval*", "apps*", "tools*"]
+
+[tool.setuptools.package-data]
+"data_toolkit.synthetic" = ["*.json"]
+
+[tool.setuptools]
+include-package-data = true
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "viewer/vendor/three/LICENSE"]

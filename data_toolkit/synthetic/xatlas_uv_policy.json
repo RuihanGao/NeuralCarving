@@ -1,0 +1,15 @@
+{
+  "version": "xatlas-uv-v1-pilot",
+  "uv_policy": "xatlas_regenerated",
+  "calibration_status": "pilot",
+  "xatlas_version": "0.0.11",
+  "xatlas_threads": 1,
+  "colocal_epsilon": 1.192092896e-7,
+  "chart_options": {"fix_winding": true, "use_input_mesh_uvs": false, "max_boundary_length": 0.0, "max_chart_area": 0.0, "max_cost": 2.0, "max_iterations": 1, "normal_deviation_weight": 2.0, "normal_seam_weight": 4.0, "roundness_weight": 0.009999999776482582, "straightness_weight": 6.0, "texture_seam_weight": 0.5},
+  "pack_options": {"bilinear": true, "blockAlign": false, "bruteForce": true, "create_image": false, "max_chart_size": 0, "padding": 2, "resolution": 256, "rotate_charts": false, "rotate_charts_to_axis": false, "texels_per_unit": 0.0},
+  "solver": {"version": "wrapped-global-and-derivative-v1", "tolerance": 1e-9, "max_nfev": 300},
+  "anchors": {"version": "surface-moment-canonical-v1", "eigen_gap_min": 0.02, "eigen_gap_margin": 0.002, "sign_margin": 0.02, "projection_min": 0.1, "alignment_max_deg": 0.05, "condition_max": 1000000.0},
+  "packer": {"version": "translation-shelf-v1", "padding_texels": 2},
+  "tpv": {"target": 1.0, "band": [0.5, 2.0], "resolution": 128},
+  "execution": {"part_timeout_seconds": 240, "max_faces": 2000000, "max_rss_mb": 8192}
+}

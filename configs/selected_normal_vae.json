@@ -1,0 +1,89 @@
+{
+  "architecture": {
+    "decoder": {
+      "args": {
+        "block_args": [
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "block_type": [
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d"
+        ],
+        "latent_channels": 32,
+        "model_channels": [
+          1024,
+          512,
+          256,
+          128,
+          64
+        ],
+        "num_blocks": [
+          4,
+          16,
+          8,
+          4,
+          0
+        ],
+        "out_channels": 6,
+        "pred_subdiv": false,
+        "up_block_type": [
+          "SparseResBlockC2S3d",
+          "SparseResBlockC2S3d",
+          "SparseResBlockC2S3d",
+          "SparseResBlockC2S3d"
+        ],
+        "use_fp16": true
+      },
+      "name": "SparseUnetVaeDecoder"
+    },
+    "encoder": {
+      "args": {
+        "block_args": [
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "block_type": [
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d",
+          "SparseConvNeXtBlock3d"
+        ],
+        "down_block_type": [
+          "SparseResBlockS2C3d",
+          "SparseResBlockS2C3d",
+          "SparseResBlockS2C3d",
+          "SparseResBlockS2C3d"
+        ],
+        "in_channels": 6,
+        "latent_channels": 32,
+        "model_channels": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "num_blocks": [
+          0,
+          4,
+          8,
+          16,
+          4
+        ],
+        "use_fp16": true
+      },
+      "name": "SparseUnetVaeEncoder"
+    }
+  }
+}

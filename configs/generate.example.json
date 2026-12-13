@@ -1,0 +1,8 @@
+{
+  "workdir": "/path/to/new/work",
+  "inputs": "/path/to/inputs",
+  "uid": "asset-id",
+  "pipeline": "/path/to/TRELLIS.2-4B",
+  "shape_decoder": "/path/to/TRELLIS.2-4B/ckpts/shape_dec_next_dc_f16c32_fp16",
+  "dino": "/path/to/dinov3"
+}

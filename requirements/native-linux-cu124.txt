@@ -1,0 +1,13 @@
+# Install external dependencies from authenticated artifacts; build included o_voxel from source.
+# These are NOT PyPI resolution instructions.
+# Match CPython 3.10, Torch 2.6.0+cu124, C++ ABI=0, Linux x86_64 and target GPU.
+# Build/provenance contract: docs/INSTALL.md. Never substitute public upstream o-voxel.
+cumesh==0.0.1
+flex_gemm==1.0.0
+o_voxel==0.0.1
+nvdiffrast==0.4.0
+flash_attn==2.7.3
+utils3d==0.0.2
+zstandard==0.25.0
+moderngl==5.12.0
+ninja==1.13.0

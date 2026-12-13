@@ -1,0 +1,13 @@
+{
+  "out": "/path/to/prepared/edit",
+  "case": "asset-part",
+  "case_definition": {
+    "replace_with": "the identity.case object from prepared.json"
+  },
+  "control": "masked",
+  "pipeline": "/path/to/TRELLIS.2-4B",
+  "dino": "/path/to/dinov3",
+  "config_dir": "/path/to/normal-model-configs",
+  "encoder": "/path/to/encoder.safetensors",
+  "normal_reference": "/path/to/normal-reference.png"
+}

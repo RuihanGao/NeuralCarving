@@ -1,0 +1,15 @@
+{
+  "version": "inherited-uv-v1-pilot",
+  "calibration_status": "pilot",
+  "position_relative_tolerance": 1e-8,
+  "uv_relative_tolerance": 1e-7,
+  "uv_determinant_relative_tolerance": 1e-10,
+  "geometry_area_relative_tolerance": 1e-14,
+  "significant_island_area_ratio": 1e-6,
+  "seam_rotation_p95_max_deg": 30.0,
+  "seam_length_gt_45deg_max_ratio": 0.01,
+  "normal_unit_tolerance": 0.002,
+  "tangent_tolerance": 0.002,
+  "roundtrip_atol": 2e-6,
+  "tpv_relative_tolerance": 0.0001
+}

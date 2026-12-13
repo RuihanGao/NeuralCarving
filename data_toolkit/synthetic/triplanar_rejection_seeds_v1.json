@@ -1,0 +1,262 @@
+{
+  "rule": "triplanar-geometry-rejection-v1",
+  "scope": "PartVerse UIDs rejected for current triplanar curation; no source mutation; explicit versioned revalidation required to remove a rejection",
+  "manifest_sha256": "4514bc36bd1385708aed70f8c9082fa713d9ab1b93a3c454c90876f83a9efbe0",
+  "records": [
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "c873b32c8b6344e4a2b6b9b8bb9c075f",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "cdb3717b991e0e32e3b70e05d3b2a84bb4b6355ce0ec717a66fba3c0581bbbdf",
+        "1.glb": "f0d189c2ff5b532ff574ed14b0ed7bffbc7f8428d0adb4bbfe51c312f1ecbca3",
+        "10.glb": "f627b91eaa53dc0646271cbe2b5eb3b24ab56e8831eb8feee0b99bcfd8451208",
+        "2.glb": "f19109dcf1edb72db811ea66fb83effb8c551d5ee672511b8d8e2dc0adbf159f",
+        "3.glb": "086a96cdd01c02486af1838b4ae58b00d320c02402bb73280af62961e5dc5027",
+        "4.glb": "2e186e4dfc60d530fe2654a6b169eb3c5de46e70e315d7203199e3fc8ab718ff",
+        "5.glb": "164b82e7bcdbc9a0985864097137632a9be0e3f39ad4e9eab8d86881fe77455f",
+        "6.glb": "0b82bf72faa96fde5d5df32dc015a4d45179a408b1f767b2d2f712966ad6118e",
+        "7.glb": "eef976b713f1af63e43048793365a28d9e91e4d8e23263c213faa183c48bfdc6",
+        "8.glb": "e158078588200b5febb7189b4adee4d5536e23fe16f1c6c03f2cad5300904e61",
+        "9.glb": "71697b9dc23d9f586e0e6815ef278822fb48cbf55face4fe1ce3ef1079de43de"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "60a209f3107f4e1db6d5c9f976921832",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "9432e1bce774b564fd5c1cd22f4fca54adb136ccaaa84f1d7cdb48f6feb30572",
+        "1.glb": "6ced8586964900503043ad7d538b6dfb529426b503848c1baf9e48efff80545d",
+        "2.glb": "8bc1280ce26076ce623f96446f3850891d6d1babc18f91a24596d30b08b462fc",
+        "3.glb": "4d99b958b1477e97a15b52cd9b54b6edc72e618c057c04a5c681e4647cbbcc87"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "110b934b49bc40d1bbd6f73e3d3fdffc",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "d31a5ec227c72bf7516e2bb074cb28675a4dafe5a6194435267023e181d0024b",
+        "1.glb": "cae361c19ab70be73c0ebd7b4a781e06e54665eb6bad3f618cc2540e5a8b016f",
+        "2.glb": "a67ba62a7d72cbb320d6358c12837a20eda28f5a373328766f61e3b89a018bd0",
+        "3.glb": "b1b8c617599d22a104b1b7126708796da2874edad828e95a6b07b92b87041ea8",
+        "4.glb": "ca261450430cd325b8abef322d185881a10efc4de380bdceffc95e06ee47fe26",
+        "5.glb": "292adac5d0801a795179ea5dc9d1ba9379bf953968a58cb4990aeab06b74c66a",
+        "6.glb": "99bfd029a95973b92134d19cb2d9863e02a1280f5c7e53276d07e5adb9f8b8f2",
+        "7.glb": "89e46b2626a4f13261011ccead9002484d8a178fd3a00a0dfd205960b1229415"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "cce3a987bda2410993fbc7a24db70eb5",
+      "decision": "reject",
+      "reason": "export_tangent",
+      "error": "ValueError: B2 invalid or stale final Mikk tangents",
+      "source_hashes": {
+        "0.glb": "51ae793bc559feabc7a329f143b5b6f432e99a8761ea98b3575515a93f52079a",
+        "1.glb": "6cbd3e1831801ef42e22334642162da21242ba19629c551596bf513886a09d9f",
+        "2.glb": "b9d14e541354bd597c669e039fb1fc23c5c548a2819db4560519c451578da67b",
+        "3.glb": "2eee711943df4a08d919359b29b0311e04071c9df322e981a0db581842bf1e9d"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "55f3578178354de999ff200eea3ad0e8",
+      "decision": "reject",
+      "reason": "atlas_uv",
+      "error": "ValueError: invalid atlas UV triangles",
+      "source_hashes": {
+        "0.glb": "24b982f9671f4ee3d53312b901642cd76b4dcbb38c29c7031c99df12a45c0820",
+        "1.glb": "b686c525c31bdf565af45eae3ad89180a5648ab0e26821f956e7715cd2e646ed",
+        "2.glb": "3777ac06414d49f5b0e4f858789d4072df513bd2c0f7f33a99326c8e1576a9b4"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "eb9a45df1522410ab0b8f8e2249ec8c6",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "6464c311c27372fbb6ceda38bf4582cef29f3186905886ad5ac5831b447d8819",
+        "1.glb": "8fe8b2b8bd049b6f9d10a80cb0e7233160d85e0999018608f09beaab0184be0c",
+        "2.glb": "446b24c64e592ad6a7f7b72f24fe2eb1fa739a259646c7e9f251bb7eaa8e3b96"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "4134501d2dc34aa196449a7a50bf8a09",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "da1d6562139375311ae179b4e798d2fde0aecddd9d34695f02eeda89015ae0ce",
+        "1.glb": "950f35a16d574192fc9cbcb8af9f5e4fd306afd6a3b1603a25256a4156dc40ab",
+        "2.glb": "1411d0dbb6cc31b6513ac6d03083cff9110efef215b82f98a10da84a9505d245",
+        "3.glb": "4b248116a4240b14d40313540d098e56002465b0929e5093c25543fd799c87cc",
+        "4.glb": "a1de6736b13f006d859c12bc29111d7d4f4a44cf3368e489e20b2d5b5854108b",
+        "5.glb": "c818d53abf5c7ff96bce760b94e27abd885aeb6ebdf72b35981d4d512db015e2"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "3a124fc5c6c04a1690209f340ffae441",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "192b8becb98ed85eaef01283d5db9ab7a873554141c79634179a6c480496bd65",
+        "1.glb": "ee86af0358bf3d0654df2da747999f91fb5d11dc77eebd6a86898b03345ce9f3",
+        "2.glb": "a881897f08d426d322702a0bbb0fb3c60c1f6b425dfbab2ce9f1561c59869adf",
+        "3.glb": "3d2ee9f7755d31bd710c09d5222c64d52b56cfca293e48991914e24028e9ed0f",
+        "4.glb": "461cca7f84883e53565cb2659250fdb1dec8b781acc490758acd14a70a22d083",
+        "5.glb": "c5e28d1be4090b56f1a14d64cdcc63bc32973e90c655177829e5fefb043c16ff"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "7136d33afee14e439cae3eace83335ff",
+      "decision": "reject",
+      "reason": "export_tangent",
+      "error": "ValueError: B2 invalid or stale final Mikk tangents",
+      "source_hashes": {
+        "0.glb": "7482f06a8244653e9ae5b186a34d4af3cff984102613120d0020b32e4fc13d92",
+        "1.glb": "fa6e82ab4e84dbb44a9ad8577fecb29b472130b0b7f13c5e7d6754f6a7fdd892",
+        "10.glb": "8bc91743b74b535d9d2987269440ae42da22a9def11866a9c14b8a085f1bf3ef",
+        "11.glb": "155f18b684103bd230614118508e9422141052ba2c7f132e684d317852db16e9",
+        "12.glb": "db6c85251796a15442b4042f36b0a0ff006e92827b46aed6f66ade68f7088e1b",
+        "13.glb": "7d7ce848080a327c96922a906b9b45906a509ff7b8dcab9cd5b3caeb6a0322c6",
+        "14.glb": "cc0dcd9befb627e13df5c58c87f617983e7f6c8ba345704e804114b5f7c86801",
+        "15.glb": "79bbb18849e9d8693778e5d94312aa08eac013f43de4cd845f89ccafcdf21a70",
+        "16.glb": "035e99597e7093dd29349b347a68fe832634c9d027d53b3e807718ac1a8e7136",
+        "17.glb": "f56c8a9c311c4424a13c53d8833148658c0b27b45bc31333ab2bfe18002b1ab6",
+        "18.glb": "7353d253046cd84bde8bbe9714698af2c4631014ecc1e24a11da0c0a5d849d79",
+        "19.glb": "51d117a212edd655a771de2d281dc89959d81d94f768d0dd2e038df0eff23989",
+        "2.glb": "448095c721c0d52b1c18c297ab16387e334c65565e63562e98bd3e24aaa5d6d4",
+        "3.glb": "4a21936c8de591e9d4cf6de6a1cdae18e1c2ee82d847c17945d6282f25176a9d",
+        "4.glb": "459ee995b0a639e4791fc2d7947bdeab4f29c173362d0290b0daee74b5659c2a",
+        "5.glb": "7d6e9219836a6656560d4a613add56d3857fc2c9f26f7e209e39064fa889183b",
+        "6.glb": "7565797d1196107644ed9340fa6f486f1436326d44208bd6249874b5f8b0b58f",
+        "7.glb": "05c16a66426739337e920a8f4fb8fb04911e412aaf21fa69009271e17ca57329",
+        "8.glb": "a45d70d1e78b3674fef8d0a74586f973dfe0ed5c9fa244c8b4d0d94ac9ffe877",
+        "9.glb": "97b0a580c3e60dace56c3c8531b11ee496b265cb5f15e55f3f3e9152179391d6"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "4252a510f3c8476ab98fe9f99100696e",
+      "decision": "reject",
+      "reason": "atlas_uv",
+      "error": "ValueError: invalid atlas UV triangles",
+      "source_hashes": {
+        "0.glb": "abeed572633702fa714b39dd5b82a3c8b8734a4accafc712108c82f7532d9c2d",
+        "1.glb": "044fcd8a6b89024471b9e24b32fe5a088c6fb157cc7f067179ad75ef81f284b1",
+        "10.glb": "e1f8caa0fddc5e606a0c525cd64efe6314cbf1356d18c83956d5b47276af7396",
+        "11.glb": "85fe34b0916d6464ea6097071bda50a4741ad0ef25c4ee6ce3541191f70e025c",
+        "12.glb": "4ea93b42a62ce177e7e4565108a0da4cbc5e082efcbf7c0cd049a968bd5bfb98",
+        "13.glb": "a90ab834bcf72bccea831c8bf213426761bb9f2f3fd825aee63fc8ebd528cd6e",
+        "14.glb": "b1b46b387c7f3f5a542e4df61f9baa94f9299eb197c47307cf0b1ed75e0718fe",
+        "15.glb": "59b8fd062375894f18ae858439ef12a18168d5e678e98169984979eeee8298dc",
+        "16.glb": "a895848f0daf6c306f1f78bbd21b3ed3697f66593578b4f265138c1d804e996f",
+        "17.glb": "58d6e1301bc948ee0a06231e3649a7f459361218a2babf71bf45059ee5ffdb41",
+        "18.glb": "f9ba168fa68f6ea0ccccc013fd9c671a965d21d2014ee8dfe6ba603d8a2855fe",
+        "19.glb": "114b10125aadbd490e0c9aecfcaa8ba00821f68b94ac17797a3000bfdace312c",
+        "2.glb": "e9b6937e7afd91a22c679de455ad57b5bc3dc2d1685f1aded52cce5f78ecf3fa",
+        "20.glb": "fdf701fca009a227dd3042536a39ed37674a8bd86174a41f43a0c952456aa25b",
+        "21.glb": "a705000dcacbfaa14ba891c8d7c6008ef29308b3cf0699f663c477220bcff189",
+        "22.glb": "f2bd105a60b4f30bc599f83c7f98ab1dd3de90d7a5009419a6a7d57b5b6a02cf",
+        "23.glb": "26865a64dc7f9c1ef7c5b63a56b49898906c79258534be84d2de412adcf071e8",
+        "24.glb": "192173698df348f11ce537cd1c3f99c4d6ba35362663960a244d463516426c6a",
+        "25.glb": "b1ce029acec38077706b7a7552d6d03468af154b53434849b34f68511a80c630",
+        "26.glb": "71b88d8fe97e8be78f9c9888d0dfb2424a7e658f561d13fe96c538a91a505303",
+        "27.glb": "9f9bd9d283e8f41e3968c0d39252efc3d4e30e8d28b4cde35d092592dd1c48b0",
+        "28.glb": "34249006e87c4dbce2822c9f0640746cbb8a351579ca921827aaa890628d2088",
+        "29.glb": "3bff3e9f3bc711be3ad8f07db75b62c48632d30ac3613359c8d7e44ebcebea0d",
+        "3.glb": "f04347a74085653b0fa3096cc99b57090b1352737e1d1b320dc6d76efe37f7c3",
+        "30.glb": "9220ee6398270f5ef6ffcb6ac11b00ca81495cd4bb17f1c38852921651344e86",
+        "31.glb": "2213fbba59ff8062a366e8f7f7b04392166c66f98d93a51b42c4d8fb7fb4c831",
+        "32.glb": "e093cf3fd80c2ddcb8b1ed7463e24e5161d78cdd4db9d4f2aa20ab07d2ee4157",
+        "4.glb": "6a590dc648aa63e94e8677381b14cd5490efa410190956aba097bb3609e68efe",
+        "5.glb": "30a04f8dd4d829136b94d61fa987bdd90df4ac5bc2f730d805047f003700ac38",
+        "6.glb": "7218b3e5a0fb42a0dee3145e6bf1a55906d18b530e0187b0be7ca49515f9a66e",
+        "7.glb": "9d55ddbee2034028f45a8b76b54e29db07f1a8b780d0d0612c2a6d4f2a5a6f2c",
+        "8.glb": "710b438117c4c7418e720c7b43223d73b531aa110c815e62986bc42bb867f8e8",
+        "9.glb": "76c597372277c6169617b09a798c0a194f836779728cf303d56fe7a28077362f"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "703600c8d4e6400aa965b87edf37736b",
+      "decision": "reject",
+      "reason": "bake_tangent",
+      "error": "ValueError: invalid bake Mikk frame",
+      "source_hashes": {
+        "0.glb": "d7373f7ec4843c1ff21eba3d1ca750c390054629c41586fbfd4332913df79cf0",
+        "1.glb": "c3f2aa30274f9b996752e6eac87876c0636d41beec64c22fdab5a6090aaea8cf",
+        "10.glb": "bc65927fa2b8f8d4bd8ad6ddc3a87bbc664b1e9c86c2286547927e477f53e00c",
+        "2.glb": "a0f86b292d5b7154a7e593bfa334f7070f13c0125ded65c7bcb76a5e6fe9c78b",
+        "3.glb": "2a2796ed56cf75d186bda8247f420ffe84fcd872653c95e64a69bfe33a4c43ab",
+        "4.glb": "00345e4114a43e379aeda9b39b55220413261339d39a052cc80e47bd9e3b14c2",
+        "5.glb": "42be9014b33b43c1f555d99f4e9376672f0d66b3440dc2815933ba1caf152d8c",
+        "6.glb": "310637c860e4937694dc8ec5c47624fae6ae8590f09901e4a81a2b4c8454b3ce",
+        "7.glb": "af2ca8a9da84d43f48ecef1654ca2c74bf05e9b5523400c9b9146fbe75d1b7bb",
+        "8.glb": "718ba5487c5a13c7d28bdbaad588069742db97bb2d08f9f5bd12ff07dad0272c",
+        "9.glb": "a9a943e9ee36ebadc761eb62d2af5797f0ed947469528efa70eb0c94c5c87ace"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    },
+    {
+      "rule": "triplanar-geometry-rejection-v1",
+      "uid": "476fe6527305404cb0d7e1ebe9eead63",
+      "decision": "reject",
+      "reason": "export_tangent",
+      "error": "ValueError: B2 invalid or stale final Mikk tangents",
+      "source_hashes": {
+        "0.glb": "8053213a04d9b6c15415e9912fd2770dbe9fe1c889c9e66843c91821c0bb442c",
+        "1.glb": "40d2fe13b3a2216493f58a21e92544e69f5a3a26c6e661f1753ce8d857ad0855"
+      },
+      "policy_sha256": "536e9219f3c8a850c8d1ecbf297a56f0cbdcf3979d68a329e3aea89e540d3303",
+      "execution_commit": "dd5691498aee173ec75fc0df984e173870a39fcf",
+      "diagnosis_sha256": "cd854cdc9feab436db825e9d8a78d7c8f8cab8912bf6e741e60f2aa7c28b2af6"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "rule_version": "normal-richness-bcd-v1-20261008",
+  "description": "Accept exactly when B >= 0.3 AND C >= 0.3 AND D >= 0.3.",
+  "operator": "all_greater_than_or_equal",
+  "minimum_scores": {"B": 0.3, "C": 0.3, "D": 0.3},
+  "nus_config_hash": "2b533949e8c74c8a7701a7e91e3fab1657f14d6087a689b34ac94b275b3cf62a",
+  "normalization_stats_id": "93a98b388078e448d85948565e4cdc32cf88a929c1f85623bd98abec8b91bc09",
+  "calibration_policy": "Reuse the visually reviewed 25-material pilot calibration; do not refit on the population.",
+  "scope": "Normal richness only; previous validity and isotropy decisions are independent metadata.",
+  "overrides": []
+}

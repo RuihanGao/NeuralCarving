@@ -1,0 +1,10 @@
+{
+  "denoiser_step0016000.pt": {
+    "path": "REPLACE_WITH_LOCAL_PATH/denoiser_step0016000.pt",
+    "sha256": "f55dae05d06f2a046d44b9a55ba211f06f06d35d12d9082e3ed4db898d047368"
+  },
+  "decoder.safetensors": {
+    "path": "REPLACE_WITH_LOCAL_PATH/decoder.safetensors",
+    "sha256": "c6af1f6cdbccb9432e0a10b25198a969f211566c44862e6f19dd1af4859cc856"
+  }
+}

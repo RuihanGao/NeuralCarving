@@ -1,0 +1,9 @@
+{
+  "out": "/path/to/new/refinement",
+  "manifest": "/path/to/refinement-inputs.json",
+  "asset": "asset-id",
+  "lod": 5000,
+  "pipeline": "/path/to/TRELLIS.2-4B",
+  "shape_decoder": "/path/to/TRELLIS.2-4B/ckpts/shape_dec_next_dc_f16c32_fp16",
+  "dino": "/path/to/dinov3"
+}
