@@ -272,184 +272,6 @@
       }
     ]
   },
-  "conditioning": {
-    "objects": [
-      {
-        "id": "47b0",
-        "label": "Ornamental shield",
-        "camera": {
-          "position": [
-            0.6,
-            0.25,
-            1.8
-          ],
-          "target": [
-            0,
-            0,
-            0
-          ],
-          "up": [
-            0,
-            1,
-            0
-          ],
-          "fov_degrees": 40
-        },
-        "models": [
-          {
-            "label": "Combined \u00b7 generated normal reference",
-            "url": "assets/47b0-D16_MS_C26_GTRGB.glb",
-            "poster": "assets/47b0-D16_MS_C26_GTRGB-poster.png"
-          },
-          {
-            "label": "Combined \u00b7 GT normal reference",
-            "url": "assets/47b0-D16_MS.glb",
-            "poster": "assets/47b0-D16_MS-poster.png"
-          },
-          {
-            "label": "MatSynth \u00b7 generated normal reference",
-            "url": "assets/47b0-D16_M_C26_GTRGB.glb",
-            "poster": "assets/47b0-D16_M_C26_GTRGB-poster.png"
-          },
-          {
-            "label": "MatSynth \u00b7 GT normal reference",
-            "url": "assets/47b0-D16_M.glb",
-            "poster": "assets/47b0-D16_M-poster.png"
-          }
-        ],
-        "references": [
-          {
-            "label": "Shared GT RGB",
-            "url": "assets/47b0-reference_rgb.png"
-          },
-          {
-            "label": "Generated normal reference",
-            "url": "assets/47b0-reference_generated_normal.png"
-          },
-          {
-            "label": "GT normal reference",
-            "url": "assets/47b0-reference_normal.png"
-          }
-        ]
-      },
-      {
-        "id": "5e89",
-        "label": "Decorative plate",
-        "camera": {
-          "position": [
-            0.8,
-            1.5,
-            1.3
-          ],
-          "target": [
-            0,
-            0,
-            0
-          ],
-          "up": [
-            0,
-            1,
-            0
-          ],
-          "fov_degrees": 40
-        },
-        "models": [
-          {
-            "label": "Combined \u00b7 generated normal reference",
-            "url": "assets/5e89-D16_MS_C26_GTRGB.glb",
-            "poster": "assets/5e89-D16_MS_C26_GTRGB-poster.png"
-          },
-          {
-            "label": "Combined \u00b7 GT normal reference",
-            "url": "assets/5e89-D16_MS.glb",
-            "poster": "assets/5e89-D16_MS-poster.png"
-          },
-          {
-            "label": "MatSynth \u00b7 generated normal reference",
-            "url": "assets/5e89-D16_M_C26_GTRGB.glb",
-            "poster": "assets/5e89-D16_M_C26_GTRGB-poster.png"
-          },
-          {
-            "label": "MatSynth \u00b7 GT normal reference",
-            "url": "assets/5e89-D16_M.glb",
-            "poster": "assets/5e89-D16_M-poster.png"
-          }
-        ],
-        "references": [
-          {
-            "label": "Shared GT RGB",
-            "url": "assets/5e89-reference_rgb.png"
-          },
-          {
-            "label": "Generated normal reference",
-            "url": "assets/5e89-reference_generated_normal.png"
-          },
-          {
-            "label": "GT normal reference",
-            "url": "assets/5e89-reference_normal.png"
-          }
-        ]
-      },
-      {
-        "id": "a739",
-        "label": "Helmet",
-        "camera": {
-          "position": [
-            0.7,
-            0.35,
-            1.8
-          ],
-          "target": [
-            0,
-            0,
-            0
-          ],
-          "up": [
-            0,
-            1,
-            0
-          ],
-          "fov_degrees": 40
-        },
-        "models": [
-          {
-            "label": "Combined \u00b7 generated normal reference",
-            "url": "assets/a739-D16_MS_C26_GTRGB.glb",
-            "poster": "assets/a739-D16_MS_C26_GTRGB-poster.png"
-          },
-          {
-            "label": "Combined \u00b7 GT normal reference",
-            "url": "assets/a739-D16_MS.glb",
-            "poster": "assets/a739-D16_MS-poster.png"
-          },
-          {
-            "label": "MatSynth \u00b7 generated normal reference",
-            "url": "assets/a739-D16_M_C26_GTRGB.glb",
-            "poster": "assets/a739-D16_M_C26_GTRGB-poster.png"
-          },
-          {
-            "label": "MatSynth \u00b7 GT normal reference",
-            "url": "assets/a739-D16_M.glb",
-            "poster": "assets/a739-D16_M-poster.png"
-          }
-        ],
-        "references": [
-          {
-            "label": "Shared GT RGB",
-            "url": "assets/a739-reference_rgb.png"
-          },
-          {
-            "label": "Generated normal reference",
-            "url": "assets/a739-reference_generated_normal.png"
-          },
-          {
-            "label": "GT normal reference",
-            "url": "assets/a739-reference_normal.png"
-          }
-        ]
-      }
-    ]
-  },
   "baseline_plate": {
     "camera": {
       "position": [
@@ -623,5 +445,447 @@
         }
       ]
     }
-  ]
+  ],
+  "gallery": {
+    "camera": {
+      "position": [
+        0,
+        0.85,
+        1.8
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "fov_degrees": 35
+    },
+    "models": [
+      {
+        "label": "Cabbage",
+        "url": "gallery/6543.glb",
+        "poster": "gallery/6543.webp",
+        "matrix": [
+          0.9999999446744247,
+          0.0,
+          0.00033264267243731326,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -0.00033264267243731326,
+          0.0,
+          0.9999999446744247,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "references": [
+          "assets/teaser-6543-rgb.png",
+          "assets/teaser-6543-ws_normal.png"
+        ],
+        "generated": false
+      },
+      {
+        "label": "Wishing well",
+        "url": "gallery/1a76.glb",
+        "poster": "gallery/1a76.webp",
+        "matrix": [
+          0.9999902759780644,
+          0.0,
+          -0.004409982915449201,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.004409982915449201,
+          0.0,
+          0.9999902759780644,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "references": [
+          "assets/teaser-1a76-rgb.png",
+          "assets/teaser-1a76-ws_normal.png"
+        ],
+        "generated": false
+      },
+      {
+        "label": "Boot",
+        "url": "gallery/baee.glb",
+        "poster": "gallery/baee.webp",
+        "matrix": [
+          0.727363127174603,
+          -0.003940008,
+          -0.6862414722283047,
+          0.0,
+          -0.06768268708698076,
+          0.994696256,
+          -0.07744941736631665,
+          0.0,
+          0.6829069743913415,
+          0.102780517,
+          0.7232387082069485,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "references": [
+          "assets/teaser-baee-rgb.png",
+          "assets/teaser-baee-ws_normal.png"
+        ],
+        "generated": false
+      },
+      {
+        "label": "Traffic cone",
+        "url": "gallery/9db3.glb",
+        "poster": "gallery/9db3.webp",
+        "matrix": [
+          1.2214739322662354,
+          0.0,
+          1.2214739322662354,
+          0.0,
+          0.0,
+          1.7274249792099,
+          0.0,
+          0.0,
+          -1.2214739322662354,
+          0.0,
+          1.2214739322662354,
+          0.0,
+          -4.8349995613098145,
+          1.1637039184570312,
+          0.03500007465481758,
+          1.0
+        ],
+        "references": [
+          "gallery/9db3-rgb.webp",
+          "gallery/9db3-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Slipper",
+        "url": "gallery/34f9.glb",
+        "poster": "gallery/34f9.webp",
+        "matrix": [
+          1.563107967376709,
+          0.07877153903245926,
+          1.0659316778182983,
+          0.0,
+          -1.1420158152475324e-08,
+          1.8884507417678833,
+          -0.13955503702163696,
+          0.0,
+          -1.0688384771347046,
+          0.11519834399223328,
+          1.5588573217391968,
+          0.0,
+          -3.112980365753174,
+          0.6324933171272278,
+          -0.3375702500343323,
+          1.0
+        ],
+        "references": [
+          "gallery/34f9-rgb.webp",
+          "gallery/34f9-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Wooden tankard",
+        "url": "gallery/e456.glb",
+        "poster": "gallery/e456.webp",
+        "matrix": [
+          1.1316871643066406,
+          0.0,
+          1.1316871643066406,
+          0.0,
+          0.0,
+          1.6004475355148315,
+          0.0,
+          0.0,
+          -1.1316871643066406,
+          0.0,
+          1.1316871643066406,
+          0.0,
+          -1.5883150100708008,
+          1.0147528648376465,
+          0.0022402144968509674,
+          1.0
+        ],
+        "references": [
+          "gallery/e456-rgb.webp",
+          "gallery/e456-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Wandering warrior",
+        "url": "gallery/143b.glb",
+        "poster": "gallery/143b.webp",
+        "matrix": [
+          2.039064884185791,
+          0.0,
+          -0.21238425374031067,
+          0.0,
+          0.0,
+          2.050096035003662,
+          0.0,
+          0.0,
+          0.21238425374031067,
+          0.0,
+          2.039064884185791,
+          0.0,
+          0.42795801162719727,
+          1.0216891765594482,
+          0.25100064277648926,
+          1.0
+        ],
+        "references": [
+          "gallery/143b-rgb.webp",
+          "gallery/143b-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Fish sculpture",
+        "url": "gallery/c9bc.glb",
+        "poster": "gallery/c9bc.webp",
+        "matrix": [
+          0.6493410468101501,
+          -0.05817709490656853,
+          2.0079026222229004,
+          0.0,
+          -0.035432543605566025,
+          2.109544277191162,
+          0.07258069515228271,
+          0.0,
+          -2.008432388305664,
+          -0.0560254231095314,
+          0.6478890776634216,
+          0.0,
+          2.6185619831085205,
+          0.9515122771263123,
+          -0.060754336416721344,
+          1.0
+        ],
+        "references": [
+          "gallery/c9bc-rgb.webp",
+          "gallery/c9bc-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Storage case",
+        "url": "gallery/92b5.glb",
+        "poster": "gallery/92b5.webp",
+        "matrix": [
+          2.396928310394287,
+          -0.012878910638391972,
+          0.5363401770591736,
+          0.0,
+          0.011759347282350063,
+          2.4561989307403564,
+          0.006426622159779072,
+          0.0,
+          -0.5363659262657166,
+          -0.003703693626448512,
+          2.3969545364379883,
+          0.0,
+          4.760066032409668,
+          0.8151395320892334,
+          0.03084397315979004,
+          1.0
+        ],
+        "references": [
+          "gallery/92b5-rgb.webp",
+          "gallery/92b5-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Stone lantern",
+        "url": "gallery/6b47.glb",
+        "poster": "gallery/6b47.webp",
+        "matrix": [
+          -0.9342109560966492,
+          0.0,
+          -1.8536114692687988,
+          0.0,
+          0.0,
+          2.0757229328155518,
+          0.0,
+          0.0,
+          1.8536114692687988,
+          0.0,
+          -0.9342109560966492,
+          0.0,
+          -4.539999961853027,
+          2.580749988555908,
+          -3.0450000762939453,
+          1.0
+        ],
+        "references": [
+          "gallery/6b47-rgb.webp",
+          "gallery/6b47-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Leather mask",
+        "url": "gallery/3081.glb",
+        "poster": "gallery/3081.webp",
+        "matrix": [
+          2.364061117172241,
+          -0.0873505100607872,
+          -0.3562031686306,
+          0.0,
+          -0.007979744113981724,
+          2.310697317123413,
+          -0.6196048259735107,
+          0.0,
+          0.3666703701019287,
+          0.613468587398529,
+          2.2830913066864014,
+          0.0,
+          -2.5981388092041016,
+          2.386829376220703,
+          -3.0940961837768555,
+          1.0
+        ],
+        "references": [
+          "gallery/3081-rgb.webp",
+          "gallery/3081-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Workshop table",
+        "url": "gallery/9840.glb",
+        "poster": "gallery/9840.webp",
+        "matrix": [
+          2.203219413757324,
+          0.0,
+          -0.7728598117828369,
+          0.0,
+          0.0,
+          2.334841728210449,
+          0.0,
+          0.0,
+          0.7728598117828369,
+          0.0,
+          2.203219413757324,
+          0.0,
+          -0.539574146270752,
+          2.3389792442321777,
+          -2.920901298522949,
+          1.0
+        ],
+        "references": [
+          "gallery/9840-rgb.webp",
+          "gallery/9840-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Leather pouch",
+        "url": "gallery/2fc8.glb",
+        "poster": "gallery/2fc8.webp",
+        "matrix": [
+          1.3578743934631348,
+          -0.0024063894525170326,
+          -0.40637242794036865,
+          0.0,
+          0.006796852219849825,
+          1.4172917604446411,
+          0.01431867852807045,
+          0.0,
+          0.4063226282596588,
+          -0.015666237100958824,
+          1.357800841331482,
+          0.0,
+          1.572892665863037,
+          2.2929930686950684,
+          -2.9854354858398438,
+          1.0
+        ],
+        "references": [
+          "gallery/2fc8-rgb.webp",
+          "gallery/2fc8-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Leather glove",
+        "url": "gallery/047d.glb",
+        "poster": "gallery/047d.webp",
+        "matrix": [
+          1.5051219463348389,
+          -0.2857814133167267,
+          -0.23968638479709625,
+          0.0,
+          0.16694723069667816,
+          1.4072452783584595,
+          -0.6295253038406372,
+          0.0,
+          0.3335404098033905,
+          0.5852370262145996,
+          1.3966964483261108,
+          0.0,
+          3.277989387512207,
+          2.3900327682495117,
+          -2.8257853984832764,
+          1.0
+        ],
+        "references": [
+          "gallery/047d-rgb.webp",
+          "gallery/047d-ws_normal.webp"
+        ],
+        "generated": true
+      },
+      {
+        "label": "Metal drum",
+        "url": "gallery/a02a.glb",
+        "poster": "gallery/a02a.webp",
+        "matrix": [
+          -0.2595670819282532,
+          0.0,
+          -2.0216622352600098,
+          0.0,
+          0.0,
+          2.038257598876953,
+          0.0,
+          0.0,
+          2.0216622352600098,
+          0.0,
+          -0.2595670819282532,
+          0.0,
+          4.899999618530273,
+          2.65911865234375,
+          -3.0450000762939453,
+          1.0
+        ],
+        "references": [
+          "gallery/a02a-rgb.webp",
+          "gallery/a02a-ws_normal.webp"
+        ],
+        "generated": true
+      }
+    ]
+  }
 }
