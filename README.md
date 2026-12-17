@@ -13,22 +13,13 @@
 [![Pretrained model](https://img.shields.io/badge/Model-D16__MS-8b5cf6?logo=huggingface)](https://huggingface.co/Ruihan28/NeuralCarving)
 [![Dataset](https://img.shields.io/badge/Dataset-Carvingverse-15803d?logo=huggingface)](https://huggingface.co/datasets/Ruihan28/Carvingverse)
 
-**NeuralCarving** adds fine surface detail to an existing 3D mesh without changing its geometry.
-Control the pattern of scales on a fish, change just the weave of a lampshade, or give the same car three different finishes.
+**NeuralCarving uses a text prompt and an optional normal patch to add surface detail to a 3D mesh.** At its core is a 3D diffusion model that generates the normal texture as a world-space residual on top of the mesh’s geometry normal, so the model only needs to learn the detail. At inference, an off-the-shelf image generator turns a user input (a text prompt, a normal patch, or both) into aligned color and normal references, which condition the 3D model. This lets users control the pattern of the surface detail as well as the overall appearance.
 
 [![NeuralCarving generates fish scales from RGB and normal references, edits the shade and base of a lamp independently, and gives one car mesh three surface patterns.](assets/teaser.png)](https://ruihangao.github.io/NeuralCarving/#generation)
-
-**What NeuralCarving adds.** Our normal VAE encodes fine surface detail as a residual relative to the mesh normals.
-[Microsoft TRELLIS.2](https://github.com/microsoft/TRELLIS.2) encodes the mesh shape and generates base materials from RGB.
-Our diffusion transformer uses both, together with a world-space normal image, to predict the residual.
-We bake the result into a tangent-space normal map.
 
 [Quickstart](#quickstart) · [Usage](#usage) · [Development](#development) · [Our code](#where-to-find-our-code) · [Credits](#credits-and-licensing)
 
 ## Quickstart
-
-**In your browser**, [rotate the fish](https://ruihangao.github.io/NeuralCarving/#generation) and toggle **Normal map** to see how the scales catch the light.
-Then [compare three finishes](https://ruihangao.github.io/NeuralCarving/#patches) on the same car.
 
 ### Generate a textured GLB locally
 
